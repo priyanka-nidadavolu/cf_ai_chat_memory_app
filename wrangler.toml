@@ -1,0 +1,14 @@
+name = "cf_ai_chat_memory_app"
+main = "src/index.ts"
+compatibility_date = "2026-04-25"
+
+[ai]
+binding = "AI"
+
+[[durable_objects.bindings]]
+name = "CHAT_MEMORY"
+class_name = "ChatMemory"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["ChatMemory"]
